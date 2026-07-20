@@ -192,11 +192,17 @@ main {
 }
 
 .footer-contacts {
+    text-align: center;
+    font-style: normal;
+}
+
+.footer-contacts-list {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    text-align: center;
-    font-style: normal;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .contact-link {
@@ -211,8 +217,17 @@ main {
 .social-icons {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+}
+
+.social-icons-list {
+    display: flex;
+    justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .social-box {
